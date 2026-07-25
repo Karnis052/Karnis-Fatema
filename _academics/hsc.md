@@ -1,6 +1,6 @@
 ---
 title: "HSC"
-permalink: /acdemics/hsc
+permalink: /academics/hsc
 ---
 
 This is a description of a HSC. 
