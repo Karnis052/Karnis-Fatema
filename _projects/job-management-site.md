@@ -1,8 +1,6 @@
 ---
 title: "Job Management Site"
-collection: projects
-type: Laravel and Vue.js project
-permalink: /projects/job-management-site
+weight: 1
 ---
 
 This is a description of Job Management Site

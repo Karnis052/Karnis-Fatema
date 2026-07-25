@@ -1,6 +1,6 @@
 ---
 title: "Samsung Research & Development Bangladesh"
-permalink: /experience/samsung
+weight: 1
 ---
 
 This is a description of a Samsung
