@@ -7,6 +7,8 @@ author_profile: true
 
 {% include base_path %}
 
-{% for post in site.academics reversed %}
+
+{% assign sorted_academics = site.academics | sort: "weight" %}
+{% for post in sorted_academics %}
   {% include archive-single.html %}
 {% endfor %}
