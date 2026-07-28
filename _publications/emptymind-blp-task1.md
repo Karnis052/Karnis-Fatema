@@ -8,5 +8,3 @@ authors: "Udoy Das, Karnis Fatema, Md. Ayon Mia, et al., Hasan Murad"
 venue: "1st Workshop on Bangla Language Processing (BLP-2023), co-located with EMNLP 2023"
 paperurl: "https://www.researchgate.net/publication/376393260"
 ---
-
-This paper presents a Hierarchical-BERT based approach for detecting violence-inciting text in Bangla, developed for the BLP-2023 shared task.
