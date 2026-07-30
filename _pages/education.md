@@ -1,5 +1,5 @@
 ---
-layout: archive
+layout: single
 title: "Education"
 permalink: /education/
 author_profile: true
@@ -8,7 +8,7 @@ author_profile: true
 {% include base_path %}
 
 
-{% assign sorted_academics = site.academics | sort: "weight" %}
-{% for post in sorted_academics %}
+{% assign sorted_education  = site.education  | sort: "weight" %}
+{% for post in sorted_education  %}
   {% include archive-single.html %}
 {% endfor %}
