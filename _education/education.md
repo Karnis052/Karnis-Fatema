@@ -16,11 +16,10 @@ weight: 1
 
 - - Ranked **17th among 131 students (Top 13%)** in the Department of Computer Science and Engineering.
 - Undergraduate thesis focused on **Healthcare Artificial Intelligence**, 
-- Achieved outstanding performance in several advanced Computer Science courses, including Artificial Intelligence, Machine Learning, Operating Systems, Computer Networks, Compiler Design, Data Structures, and Computer Architecture.
 
 ### Selected Coursework
 
-#### Artificial Intelligence & Machine Learning
+### Artificial Intelligence & Machine Learning
 
 - Machine Learning
 - Artificial Intelligence
@@ -28,7 +27,7 @@ weight: 1
 - Numerical Analysis
 - Theory of Computing
 
-#### Embedded Systems & Computer Engineering
+### Embedded Systems & Computer Engineering
 
 - Microprocessors and Assembly Language Programming
 - Computer Architecture
@@ -36,7 +35,7 @@ weight: 1
 - Digital Logic Design
 - Electronic Devices and Circuits
 
-#### Core Computer Science
+### Core Computer Science
 
 - Data Structures
 - Algorithms Design and Analysis
@@ -46,7 +45,7 @@ weight: 1
 - Compiler Design
 - Information Security
 
-#### Mathematical Foundation
+### Mathematical Foundation
 
 - Differential & Integral Calculus
 - Coordinate Geometry and Differential Equations
@@ -62,6 +61,7 @@ weight: 1
 **Chattogram Education Board**  
 **Science**  
 **GPA:** 5.00 / 5.00
+
 ---
 
 ## Secondary School Certificate (SSC)
@@ -70,4 +70,5 @@ weight: 1
 **Chattogram Education Board**  
 **Science**   
 **GPA:** 5.00 / 5.00
+
 ---
