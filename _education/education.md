@@ -10,6 +10,7 @@ weight: 1
 **Chittagong University of Engineering & Technology (CUET), Bangladesh**  
 **Department:** Computer Science and Engineering  
 **Duration:** 2018 – 2022
+**GPA:** 3.68 / 4.00
 
 ### Academic Highlights
 
