@@ -222,7 +222,7 @@ collections:
   publications:
     output: true
     permalink: /:collection/:path/
-  academics:
+  education:
     output: true
     permalink: /:collection/:path/
   experience:
@@ -242,10 +242,10 @@ defaults:
     values:
       layout: single
       author_profile: true
-  # academics
+  # education
   - scope:
       path: ""
-      type: academics
+      type: education
     values:
       layout: single
       author_profile: true

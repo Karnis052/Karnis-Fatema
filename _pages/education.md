@@ -1,7 +1,7 @@
 ---
 layout: archive
-title: "Academics"
-permalink: /academics/
+title: "Education"
+permalink: /education/
 author_profile: true
 ---
 
