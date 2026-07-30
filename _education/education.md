@@ -58,20 +58,16 @@ weight: 1
 
 ## Higher Secondary Certificate (HSC)
 
-**Chittagong Government Women's College**  
+**Chittagong Government Women's College**, **2018**  
 **Chattogram Education Board**  
 **Science**  
-**2018**  
 **GPA:** 5.00 / 5.00
-
 ---
 
 ## Secondary School Certificate (SSC)
 
-**Chakaria Korak Biddyapith**  
+**Chakaria Korak Biddyapith**, **2016**  
 **Chattogram Education Board**  
-**Science**  
-**2016**  
+**Science**   
 **GPA:** 5.00 / 5.00
-
 ---
