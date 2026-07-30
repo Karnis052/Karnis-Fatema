@@ -1,7 +1,7 @@
 {% assign author_list = include.authors | split: ", " %}
 {% for author in author_list %}
   {% if author == site.author.name %}
-    <strong class="author-highlight">{{ author }}</strong>
+    <strong class="author-highlight" style="color: #2e7d32;">{{ author }}</strong>
   {% else %}
     {{ author }}
   {% endif %}

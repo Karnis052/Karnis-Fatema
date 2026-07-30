@@ -37,11 +37,21 @@ layout: default
         {% if page.collection == 'teaching' %}
           <p> {{ page.type }}, <i>{{ page.venue }}</i>, {{ page.date | default: "1900-01-01" | date: "%Y" }} </p>
         {% elsif page.collection == 'publications' %}
-          {% if page.authors %}
-            <p>{% include publication-authors.html authors=page.authors %}<br />Published in <i>{{ page.venue }}</i></p>
-          {% else %}
-            <p>Published in <i>{{ page.venue }}</i></p>
-          {% endif %}
+          <p class="archive__item-publication">
+            {% if page.authors %}
+              {% include publication-authors.html authors=page.authors %}<br />
+            {% endif %}
+            Published in <i>{{ page.venue }}</i>
+            {% if page.paperurl %}
+              <br /><a href="{{ page.paperurl }}">Paper</a>{% if page.slidesurl or page.bibtexurl %} | {% endif %}
+            {% endif %}
+            {% if page.slidesurl %}
+              <a href="{{ page.slidesurl }}">Download Slides</a>{% if page.bibtexurl %} | {% endif %}
+            {% endif %}
+            {% if page.bibtexurl %}
+              <a href="{{ page.bibtexurl }}">Download Bibtex</a>
+            {% endif %}
+          </p>
         {% elsif page.venue and page.date %}
           <p>Published in <i>{{ page.venue }}</i>, {{ page.date | default: "1900-01-01" | date: "%Y" }} </p>
         {% elsif page.date %}
@@ -53,6 +63,7 @@ layout: default
       <section class="page__content" itemprop="text">
         {{ content }}
 
+        {% unless page.collection == 'publications' %}
         {% if page.citation and page.paperurl and page.slidesurl and page.bibtexurl %}
           <p style="font-size: smaller">Recommended citation: {{ page.citation }}<br /><a href="{{ page.paperurl }}">Paper</a> | <a href="{{ page.slidesurl }}">Download Slides</a> | <a href="{{ page.bibtexurl }}">Download Bibtex</a></p>
         {% elsif page.citation and page.paperurl and page.slidesurl %}
@@ -78,6 +89,7 @@ layout: default
         {% elsif page.bibtexurl %}
           <p style="font-size: smaller"><a href="{{ page.bibtexurl }}">Download Bibtex</a></p>
         {% endif %}
+        {% endunless %}
 
         {% if page.link %}<div><a href="{{ page.link }}" class="btn">{{ site.data.ui-text[site.locale].ext_link_label | default: "Direct Link" }}</a></div>{% endif %}
       </section>
