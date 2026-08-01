@@ -6,7 +6,7 @@ author_profile: true
 ---
 
 ## Samsung Electronics
-*Software Engineer* 
+*Software Engineer*   
 *March 2025 – Present*
 
 Developing Android and embedded software for Samsung consumer devices with a focus on reliability, privacy, and user experience.
