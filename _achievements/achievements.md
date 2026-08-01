@@ -56,3 +56,12 @@ author_profile: true
 - 260th Place — Google Code Jam to I/O for Women 2022 *(International)*
 - 607th Place — Google Code Jam to I/O for Women 2021 *(International)*
 - Qualified for *Facebook Hacker Cup 2023 Round 2* *(International)*
+
+
+---
+
+# Leadership & Activities
+
+- *Vice President*, Cox's Bazar Student Forum (CSF), CUET *(2023–2024)*
+- *Speaker*, *"Unlocking the Job Market"*, CUET Computer Club *(March 2025)*
+- *Active Member*, CUET Debating Club *(2019–2024)*
