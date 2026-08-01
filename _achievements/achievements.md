@@ -60,7 +60,7 @@ author_profile: true
 
 ---
 
-# Leadership & Activities
+## Leadership & Activities
 
 - *Vice President*, Cox's Bazar Student Forum (CSF), CUET *(2023–2024)*
 - *Speaker*, *"Unlocking the Job Market"*, CUET Computer Club *(March 2025)*
