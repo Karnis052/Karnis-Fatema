@@ -1,6 +1,57 @@
+
 ---
-layout: single
 weight: 1
+---
+
+# Technical Skills
+
+### Programming
+- **Languages:** C++, C, Python, Kotlin, JavaScript
+- **Software Engineering:** Object-Oriented Programming (OOP), Data Structures & Algorithms, REST APIs, Authentication & Authorization, Asynchronous Processing, Performance Optimization, Event-Driven Systems
+
+### Artificial Intelligence & Machine Learning
+- Deep Learning
+- Computer Vision
+- Natural Language Processing (NLP)
+- TensorFlow
+- PyTorch
+- CNN Architectures (ResNet, Xception, Inception)
+- Transformer-based Models
+
+### Mobile & Embedded Systems
+- Android Development
+- Jetpack Compose
+- Firebase Cloud Messaging (FCM)
+- RTOS
+- Embedded Software Development
+
+### Web Development
+- **Frontend:** React, Vue.js, HTML, CSS, Tailwind CSS
+- **Backend:** Laravel, Node.js, Express.js
+
+### Databases
+- MySQL
+- PostgreSQL
+- MongoDB
+- Redis
+- Room Database
+
+### Tools & Platforms
+- Git
+- GitHub
+- Docker
+- Linux
+- Windows
+- LaTeX
+
+## Online Judge Profiles
+
+- **Codeforces:** https://codeforces.com/profile/your_handle
+- **CodeChef:** https://www.codechef.com/users/your_handle
+- **AtCoder:** https://atcoder.jp/users/your_handle
+- **StopStalk:** https://www.stopstalk.com/user/profile/your_handle
+- **HackerRank:** https://www.hackerrank.com/your_handle
+
 ---
 
 # Artificial Intelligence Achievements
@@ -41,53 +92,3 @@ weight: 1
 - **260th Place** — Google Code Jam to I/O for Women 2022 *(International)*
 - **607th Place** — Google Code Jam to I/O for Women 2021 *(International)*
 - Qualified for **Facebook Hacker Cup 2023 Round 2** *(International)*
-
----
-
-# Skills
-
-## Programming Languages
-- C++
-- C
-- Python
-- Kotlin
-- JavaScript
-
-## Databases
-- MySQL
-- PostgreSQL
-- MongoDB
-- Redis
-- Room
-
-## Machine Learning & Deep Learning
-- TensorFlow
-- PyTorch
-
-## Frontend Development
-- Vue.js
-- React
-- Jetpack Compose
-
-## Backend Development
-- Laravel
-- Node.js
-
-## Software & Tools
-- Git & GitHub
-- Docker
-- LaTeX
-
-## Operating Systems
-- Linux
-- Windows
-- RTOS
-
-
-### Online Judge Profiles
-
-- **Codeforces:** https://codeforces.com/profile/your_handle
-- **CodeChef:** https://www.codechef.com/users/your_handle
-- **AtCoder:** https://atcoder.jp/users/your_handle
-- **StopStalk:** https://www.stopstalk.com/user/profile/your_handle
-- **HackerRank:** https://www.hackerrank.com/your_handle
