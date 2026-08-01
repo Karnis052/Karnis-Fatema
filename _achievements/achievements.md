@@ -6,28 +6,17 @@ author_profile: true
 ---
 
 
-# Technical Skills
+## Technical Skills
+---
+- Language:  C++,  C,  Kotlin,  Javascript,  Python
+- Database:  MySQL,  PostgreSQL,  Redis,  Room
+- Libraries:  TensorFlow, PyTorch, Pandas, Keras, Scikit-learn
+- Frontend:  Vue.js,  React,  Jetpack Compose
+- Backend:  Laravel, Node.js
+- Operating system:  Linux, Windows, RTOS
+- Software & Tools:  Git, GitHub, LaTeX, Docker, Jupyter, Jira
 
-### Programming Languages
-C++, C, JavaScript, Python, Kotlin
 
-### Databases
-MySQL, PostgreSQL, MongoDB, Redis, Room
-
-### Libraries
-TensorFlow, PyTorch, Pandas, Keras, Scikit-learn
-
-### Frontend Frameworks
-Vue.js, React, Jetpack Compose
-
-### Backend Frameworks
-Laravel, Node.js
-
-### Software & Tools
-Git, GitHub, LaTeX, Docker, Jupyter
-
-### Operating Systems
-Linux, Windows, RTOS
 
 ## Online Judge Profiles
 
@@ -39,7 +28,7 @@ Linux, Windows, RTOS
 
 ---
 
-# Artificial Intelligence Achievements
+## Artificial Intelligence Achievements
 
 - 1st Place — Machine Learning Competition, **CUET ETE Day 2023** *(National)*
 - 3rd Place — **BioMed Datathon 2024** *(National)*
@@ -50,9 +39,9 @@ Linux, Windows, RTOS
 
 ---
 
-# Competitive Programming
+## Competitive Programming
 
-## Online Judge Statistics
+### Online Judge Statistics
 
 - Solved *2700+ programming problems*
 - Participated in 250+ online and onsite programming contests
@@ -63,7 +52,7 @@ Linux, Windows, RTOS
 - *CodeChef:* Max Rating 1780
 - *AtCoder:* Max Rating *874*
 
-## Contest Achievements
+### Contest Achievements
 
 - 5th Place — Ahmed Zobayer IUPC, UITS *(National)*
 - 8th Place — Ada Lovelace National Girls' Programming Contest 2022 *(National)*
