@@ -1,6 +1,8 @@
-
 ---
+title: Experience
 weight: 1
+permalink: /experience/
+author_profile: true
 ---
 
 ## Samsung Electronics
