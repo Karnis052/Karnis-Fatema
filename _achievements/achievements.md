@@ -20,13 +20,12 @@ author_profile: true
 
 ## Online Judge Profiles
 
-- *Codeforces:* https://codeforces.com/profile/your_handle
-- *CodeChef:* https://www.codechef.com/users/your_handle
-- *AtCoder:* https://atcoder.jp/users/your_handle
-- *StopStalk:* https://www.stopstalk.com/user/profile/your_handle
-- *HackerRank:* https://www.hackerrank.com/your_handle
+- **Codeforces:** [check_D](https://codeforces.com/profile/check_D) (Max Rating: 1564)
+- **CodeChef:** [karnis_052](https://www.codechef.com/users/karnis_052) (Max Rating: 1780)
+- **AtCoder:** [Karnis_052](https://atcoder.jp/users/Karnis_052) (Max Rating: 874)
+- **StopStalk:** [Karnis_052](https://www.stopstalk.com/user/profile/Karnis_052)
+- **HackerRank:** [Karnis052](https://www.hackerrank.com/profile/karnis052)
 
----
 
 ## Artificial Intelligence Achievements
 

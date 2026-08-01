@@ -6,7 +6,6 @@ author_profile: true
 
 My projects reflect my interests in *artificial intelligence*, *software engineering*, and *building reliable systems*. While my primary research interests lie in AI and machine learning, I also enjoy developing scalable software that solves practical problems.
 
----
 
 ## Bangla Handwritten Digit Classification
 *Technologies:* TensorFlow, Keras, NumPy, Pandas, Matplotlib  
