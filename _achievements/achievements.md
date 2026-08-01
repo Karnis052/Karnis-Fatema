@@ -17,16 +17,6 @@ author_profile: true
 - Software & Tools:  Git, GitHub, LaTeX, Docker, Jupyter, Jira
 
 
-
-## Online Judge Profiles
-
-- **Codeforces:** [check_D](https://codeforces.com/profile/check_D) (Max Rating: 1564)
-- **CodeChef:** [karnis_052](https://www.codechef.com/users/karnis_052) (Max Rating: 1780)
-- **AtCoder:** [Karnis_052](https://atcoder.jp/users/Karnis_052) (Max Rating: 874)
-- **StopStalk:** [Karnis_052](https://www.stopstalk.com/user/profile/Karnis_052)
-- **HackerRank:** [Karnis052](https://www.hackerrank.com/profile/karnis052)
-
-
 ## Artificial Intelligence Achievements
 
 - 1st Place — Machine Learning Competition, **CUET ETE Day 2023** *(National)*
@@ -45,11 +35,14 @@ author_profile: true
 - Solved *2700+ programming problems*
 - Participated in 250+ online and onsite programming contests
 
-### Online Profiles
 
-- *Codeforces*: Max Rating 1564
-- *CodeChef:* Max Rating 1780
-- *AtCoder:* Max Rating *874*
+### Online Judge Profiles
+
+- **Codeforces:** [check_D](https://codeforces.com/profile/check_D) (Max Rating: 1564)
+- **CodeChef:** [karnis_052](https://www.codechef.com/users/karnis_052) (Max Rating: 1780)
+- **AtCoder:** [Karnis_052](https://atcoder.jp/users/Karnis_052) (Max Rating: 874)
+- **StopStalk:** [Karnis_052](https://www.stopstalk.com/user/profile/Karnis_052)
+- **HackerRank:** [Karnis052](https://www.hackerrank.com/profile/karnis052)
 
 ### Contest Achievements
 
