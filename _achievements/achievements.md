@@ -1,13 +1,12 @@
 ---
 layout: single
-title: Skills & Achievements
 weight: 1
 ---
 
 # Artificial Intelligence Achievements
 
-- 🥇 **1st Place** — Machine Learning Competition, **CUET ETE Day 2023** *(National)*
-- 🥉 **3rd Place** — **BioMed Datathon 2024** *(National)*
+- **1st Place** — Machine Learning Competition, **CUET ETE Day 2023** *(National)*
+- **3rd Place** — **BioMed Datathon 2024** *(National)*
 - **4th Place** — Multimodal Sentiment Analysis, **CLBLP 2023 (Task 1)** *(National)*
 - **6th Place** — Sentiment Analysis of Code-Mixed Text, **CLBLP 2023 (Task 2)** *(National)*
 - **7th Place** — Sentiment Analysis Task, **BLP Workshop @ EMNLP 2023** *(International)*
