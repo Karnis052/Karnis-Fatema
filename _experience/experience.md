@@ -13,7 +13,7 @@ Developing Android and embedded software for Samsung consumer devices with a foc
 
 ### Key Contributions
 - Designed a notification recovery mechanism to improve the reliability of Firebase Cloud Messaging (FCM) delivery.
-- Collaborated with a third-party logistics partner (Kajeet) to develop a privacy-preserving shipping workflow without storing personally identifiable information (PII).
+- Collaborated with a third-party logistics partner to develop a privacy-preserving shipping workflow without storing personally identifiable information (PII).
 - Contributed to the RTOS framework layer for Galaxy Buds 4P audio bring-up.
 - Engineered event-driven sound notification features for Samsung smart cradle devices.
 
