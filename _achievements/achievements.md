@@ -8,12 +8,12 @@ author_profile: true
 
 ## Technical Skills
 ---
-- Language:  C++,  C,  Kotlin,  Javascript,  Python
+- Programming Languages:  C++,  C,  Kotlin,  Javascript,  Python
 - Database:  MySQL,  PostgreSQL,  Redis,  Room
 - Libraries:  TensorFlow, PyTorch, Pandas, Keras, Scikit-learn
 - Frontend:  Vue.js,  React,  Jetpack Compose
 - Backend:  Laravel, Node.js
-- Operating system:  Linux, Windows, RTOS
+- Operating systems:  Linux, Windows, RTOS
 - Software & Tools:  Git, GitHub, LaTeX, Docker, Jupyter, Jira
 
 

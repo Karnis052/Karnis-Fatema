@@ -14,10 +14,8 @@ weight: 1
 
 ### Academic Highlights
 
-### Academic Highlights
-
-- - Ranked **17th among 131 students (Top 13%)** in the Department of Computer Science and Engineering.
-- Undergraduate thesis focused on **Healthcare Artificial Intelligence**, 
+- Ranked **17th among 131 students (Top 13%)** in the Department of Computer Science and Engineering.
+- Undergraduate thesis focused on **Healthcare Artificial Intelligence**.
 
 ### Selected Coursework
 

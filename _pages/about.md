@@ -9,8 +9,15 @@ redirect_from:
 ---
 # Hello, this is Karnis
 
-I am currently working at Samsung Research & Development Bangladesh (SRBD) as a Software Engineer. I work closely with the Biomarkers and Health AI pipeline, where I implement Android apps for our experiments. Earlier, I worked on embedded systems, especially audio and Bluetooth systems in RTOS devices. I completed my undergraduate degree in Computer Science and Engineering from CUET, where I did my thesis in the biomedical and signal processing domain of machine learning. I am enthusiastic about reinforcement learning, the biomedical sector and their applicability in embedded systems.
+I am currently working at Samsung Research & Development Bangladesh (SRBD) as a Software Engineer. I work on Biomarkers and Healthcare AI applications, implementing Android software for clinical research experiments. Previously, I worked on embedded software for RTOS-based audio and Bluetooth systems. I completed my undergraduate degree in Computer Science and Engineering at CUET, where my undergraduate thesis focused on biomedical signal processing using deep learning. 
 
 
+## Research Interests
 
-📄 [Download my resume](/files/Karnis-Fatema-CV.pdf)
+- Reinforcement Learning
+- Healthcare AI
+- Biomedical Signal Processing
+- Intelligent Embedded Systems
+
+
+📄 [Download CV](/files/Karnis-Fatema-CV.pdf)

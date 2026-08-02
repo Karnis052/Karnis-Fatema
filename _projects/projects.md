@@ -4,13 +4,13 @@ permalink: /projects/
 author_profile: true
 ---
 
-My projects reflect my interests in *artificial intelligence*, *software engineering*, and *building reliable systems*. While my primary research interests lie in AI and machine learning, I also enjoy developing scalable software that solves practical problems.
+My projects reflect my interests in *artificial intelligence*, *software engineering*, and *developing reliable software systems*. While my primary research interests lie in AI and machine learning, I also enjoy developing scalable software that solves practical problems.
 
 
 ## Bangla Handwritten Digit Classification
 *Technologies:* TensorFlow, Keras, NumPy, Pandas, Matplotlib  
 *Links:* [GitHub](https://github.com/Karnis052/ML/blob/main/Bangla_hand_written_digit.ipynb)
-Implemented and benchmarked multiple CNN architectures, including *ResNet*, *Xception*, and *Inception*, for Bangla handwritten digit recognition.
+Implemented and evaluated multiple CNN architectures, including *ResNet*, *Xception*, and *Inception*, for Bangla handwritten digit recognition.
 
 ---
 
@@ -24,4 +24,4 @@ Designed and developed a full-stack recruitment platform where employers can man
 ## CUET Bus Scheduling System
 *Technologies:* React, Node.js, Express.js, MongoDB  
 *Links:* [GitHub](https://github.com/Karnis052/CUET-BUS-Scheduling)
-Developed a MERN-stack application for managing university bus schedules with schedule configuration, route filtering, and notification support.
+Developed a MERN stack application for managing university bus schedules with schedule configuration, route filtering, and notification support.
