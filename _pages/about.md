@@ -1,7 +1,6 @@
 ---
 layout: single
 permalink: /
-title: "Karnis Fatema"
 author_profile: true
 redirect_from: 
   - /about/
@@ -16,8 +15,6 @@ I am currently working at Samsung Research & Development Bangladesh (SRBD) as a 
 
 - Reinforcement Learning
 - Healthcare AI
-- Biomedical Signal Processing
-- Intelligent Embedded Systems
 
 
 📄 [Download CV](/files/Karnis-Fatema-CV.pdf)
